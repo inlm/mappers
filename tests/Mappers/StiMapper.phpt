@@ -69,6 +69,13 @@ test(function () {
 		$row->clientType = 'unknowType';
 		$mapper->getEntityClass('client', $row);
 	}, Inlm\Mappers\InvalidStateException::class, 'Unknow type \'unknowType\' for base entity Model\Entity\Client.');
+
+	Assert::exception(function() use ($mapper) {
+		$result = LeanMapper\Result::createDetachedInstance();
+		$row = $result->getRow();
+		$row->clientType = NULL;
+		$mapper->getEntityClass('client', $row);
+	}, Inlm\Mappers\InvalidStateException::class, 'Unknow type <NULL> for base entity Model\Entity\Client.');
 });
 
 

@@ -90,7 +90,7 @@
 				$typeColumn = isset($this->stiTypeColumns[$baseEntity]) ? $this->stiTypeColumns[$baseEntity] : self::STI_TYPE_COLUMN;
 				$type = $row->{$typeColumn};
 
-				if (isset($this->stiTypes[$baseEntity][$type])) {
+				if ((is_string($type) || is_int($type)) && isset($this->stiTypes[$baseEntity][$type])) {
 					return $this->stiTypes[$baseEntity][$type];
 
 				} else {

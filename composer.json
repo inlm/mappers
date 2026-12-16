@@ -13,13 +13,13 @@
 		{"type": "other", "url": "https://www.janpecha.cz/donate/"}
 	],
 	"require": {
-		"php": "8.0 - 8.4",
-		"tharos/leanmapper": "^4.0"
+		"php": "8.0 - 8.5",
+		"tharos/leanmapper": "^4.5"
 	},
 	"autoload": {
 		"classmap": ["src/"]
 	},
 	"require-dev": {
-		"nette/tester": "^2.5"
+		"nette/tester": "^2.5.7"
 	}
 }
